@@ -2010,6 +2010,29 @@
       "referrerSource": "Doğrudan",
       "firstSeen": "2026-12-01T00:00:00.002Z",
       "lastSeen": "2026-12-01T00:00:00.002Z"
+    },
+    {
+      "key": "v_my3hgpft_n0ja7c6z",
+      "visitorId": "v_my3hgpft_n0ja7c6z",
+      "ip": "",
+      "city": "",
+      "region": "",
+      "country": "",
+      "org": "",
+      "userAgent": "Mozilla/5.0 (Linux; Android 6.0.1; Nexus 5X Build/MMB29P) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.8127.107 Mobile Safari/537.36 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)",
+      "visitCount": 1,
+      "pages": [
+        {
+          "page": "pp",
+          "time": "2026-12-25T21:09:01.002Z"
+        }
+      ],
+      "messageSent": false,
+      "referenceSent": false,
+      "referrers": [],
+      "referrerSource": "Doğrudan",
+      "firstSeen": "2026-12-25T21:09:01.002Z",
+      "lastSeen": "2026-12-25T21:09:01.002Z"
     }
   ],
   "messages": [],
